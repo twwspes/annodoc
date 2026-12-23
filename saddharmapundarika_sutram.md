@@ -39,7 +39,7 @@ The Lotus Sutra saddharmapuṇḍarīka-nāma-mahāyāna-sūtra 妙法蓮華經&
 
 
 © T.W. WONG 2018 <br>
-Email: spes(at)connect.hku.hk
+Email: [castes.rethink-94@icloud.com](mailto:castes.rethink-94@icloud.com)
 Feel free to email me if you find any mistakes in these treebanks.
 All rights reserved.
 
